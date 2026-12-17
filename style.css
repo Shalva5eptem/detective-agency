@@ -5,27 +5,6 @@
   background-color: rgb(211, 125, 125);
   color: white;
 }
-.answer fieldset {
-  border: none;
-}
-.answer .btn-accept {
-  border-radius: 35px;
-  background-color: rgb(88, 30, 30);
-  color: white;
-  padding: 10px;
-  border: none;
-  margin-bottom: 10px;
-}
-
-footer {
-  margin-top: 40px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: rgb(88, 30, 30);
-  color: white;
-  height: 10vh;
-}
 
 * {
   padding: 0;
@@ -172,4 +151,36 @@ h2 {
 }
 .evidence-card strong {
   color: rgb(211, 125, 125);
+.answer .btn-accept {
+  border-radius: 35px;
+  background-color: rgb(88, 30, 30);
+  color: white;
+  padding: 10px;
+  border: none;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.answer .btn-accept:hover {
+  background-color: rgb(211, 125, 125);
+  color: rgb(88, 30, 30);
+}
+  .answer fieldset {
+  border: none;
+}
+fieldset {
+  lineheight: 1.3;
+  padding-top: 15px;
+}
+footer {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(88, 30, 30);
+  color: white;
+  height: 10vh;
+}
+
 }/*# sourceMappingURL=style.css.map */
