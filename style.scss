@@ -9,33 +9,7 @@ $background-color: rgb(88, 30, 30);
     padding-top: 20px;
 }
 
-.answer {
-    text-align: center;
-    width: 40%;
-    margin: 0 auto;
-    background-color: $primary-color;
-    color: white;
-    fieldset {
-        border: none;
-    }
-    .btn-accept {
-        border-radius: 35px;
-        background-color: $background-color;
-        color: white;
-        padding: 10px;
-        border: none;
-        margin-bottom: 10px;
-    }
-}
-footer {
-    margin-top: 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: $background-color;
-    color: white;
-    height: 10vh;
-    {
+
 * {
     padding: 0;
     margin: 0;
@@ -187,4 +161,30 @@ margin: 15px 0;
 strong {
 color: $primary-color;
 }
+} 
+.answer {
+  .btn-accept {
+    border-radius: 35px;
+    background-color: rgb(88, 30, 30);
+    color: white;
+    padding: 10px;
+    border: none;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    &:hover {
+      background-color: rgb(211, 125, 125);
+      color: rgb(88, 30, 30);
+    }
+  }
 }
+footer {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: $background-color;
+    color: white;
+    height: 10vh;
+    {
