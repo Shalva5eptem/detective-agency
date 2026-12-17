@@ -1,1 +1,36 @@
-/*# sourceMappingURL=style.css.map */
+.grid_h2 {
+  color: rgb(211, 125, 125);
+  display: flex;
+  justify-content: center;
+}
+
+.grids {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: 400px 400px 400px;
+  grid-template-rows: 500px;
+  gap: 100px;
+}
+.grids div {
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(88, 30, 30);
+  color: rgb(161, 158, 156);
+  border-radius: 20px;
+  border: 1px solid black;
+  overflow: hidden;
+  align-items: center;
+  text-align: center;
+}
+.grids div p {
+  margin-top: 0px;
+  font-size: 20px;
+}
+.grids div h2 {
+  font-size: 30px;
+}
+.grids div img {
+  border-radius: 10px;
+  width: 400px;
+  height: 320px;
+}/*# sourceMappingURL=style.css.map */
