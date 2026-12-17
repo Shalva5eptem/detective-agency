@@ -1,0 +1,11 @@
+$primary-color: rgb(211, 125, 125);
+$text-color: rgb(161, 158, 156);
+$background-color: rgb(88, 30, 30);
+
+@mixin primary-mix{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+}
