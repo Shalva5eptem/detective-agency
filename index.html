@@ -13,8 +13,36 @@
         <section></section>
         <section></section>
         <section></section>
-        <section></section>
+        <section id="პასუხი" class="answer">
+<form action="/submit" method="POST">
+  <label for="your-name">შენი სახელი:</label>
+  <input type="text" id="your-name" name="your_name" required>
+
+  <fieldset>
+    <legend>ვინ არის დამნაშავე?</legend>
+
+    <div>
+      <input type="radio" id="person-alex" name="project_lead" value="alex" required>
+      <label for="person-alex">გიორგი აბაშიძე</label>
+    </div>
+
+    <div>
+      <input type="radio" id="person-sam" name="project_lead" value="sam">
+      <label for="person-sam">ნინო ქავთარაძე</label>
+    </div>
+
+    <div>
+      <input type="radio" id="person-jordan" name="project_lead" value="jordan">
+      <label for="person-jordan">ლევან დოლიძე</label>
+    </div>
+  </fieldset>
+
+  <button class="btn-accept" type="submit">დაადასტურე</button>
+</form>
+        </section>
     </main>
-    <footer></footer>
+    <footer>
+        <p>&copy;2026 დეტექტიური სააგენტო ყველა პერსონაჟი გამოგონილია</p>
+    </footer>
 </body>
 </html>

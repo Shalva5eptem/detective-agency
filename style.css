@@ -1,1 +1,28 @@
-/*# sourceMappingURL=style.css.map */
+.answer {
+  text-align: center;
+  width: 40%;
+  margin: 0 auto;
+  background-color: rgb(211, 125, 125);
+  color: white;
+}
+.answer fieldset {
+  border: none;
+}
+.answer .btn-accept {
+  border-radius: 35px;
+  background-color: rgb(88, 30, 30);
+  color: white;
+  padding: 10px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+footer {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(88, 30, 30);
+  color: white;
+  height: 10vh;
+}/*# sourceMappingURL=style.css.map */
