@@ -1,1 +1,54 @@
-/*# sourceMappingURL=style.css.map */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.head {
+  background-color: rgb(88, 30, 30);
+  color: rgb(161, 158, 156);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.head h2 {
+  padding-bottom: 10px;
+  color: rgb(211, 125, 125);
+}
+
+.nav a {
+  color: rgb(161, 158, 156);
+  text-decoration: none;
+  padding-right: 20px;
+}
+.nav a:hover {
+  color: rgb(211, 125, 125);
+}
+
+.hero img {
+  width: 280px;
+  border-radius: 50px;
+  margin: 50px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 20px;
+}
+.hero h1 {
+  color: rgb(211, 125, 125);
+}
+.hero h3 {
+  color: rgb(211, 125, 125);
+  margin-bottom: 20px;
+}
+.hero p {
+  padding: 10px 200px;
+  color: rgb(88, 30, 30);
+}/*# sourceMappingURL=style.css.map */

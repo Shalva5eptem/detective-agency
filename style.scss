@@ -9,3 +9,51 @@ $background-color: rgb(88, 30, 30);
     align-items: center;
     padding-top: 20px;
 }
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.head {
+    background-color: $background-color;
+    color: $text-color;
+    @include primary-mix();
+    padding-bottom: 20px;
+
+    h2 {
+    padding-bottom: 10px;
+    color: $primary-color;
+}
+}
+
+.nav a {
+    color: $text-color;
+    text-decoration: none;
+    padding-right: 20px;
+    &:hover{
+        color: $primary-color;
+    }
+}
+
+.hero img {
+    width: 280px;
+    border-radius: 50px;
+    margin: 50px;
+}
+.hero {
+    @include primary-mix();
+
+    h1 {
+        color: $primary-color;
+    }
+    h3 {
+        color: $primary-color;
+        margin-bottom: 20px;
+    }
+    p {
+    padding: 10px 200px;
+    color: $background-color;
+    }
+}
+
