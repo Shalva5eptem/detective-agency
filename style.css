@@ -1,1 +1,38 @@
-/*# sourceMappingURL=style.css.map */
+body {
+  background-color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.evidence-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 20px;
+  width: 100%;
+  padding-bottom: 40px;
+}
+.evidence-section h2 {
+  color: rgb(211, 125, 125);
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.evidence-card {
+  width: 85%;
+  max-width: 1400px;
+  padding: 20px;
+  border: 1px solid rgb(161, 158, 156);
+  border-radius: 18px;
+  background-color: rgb(88, 30, 30);
+}
+.evidence-card p {
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+  line-height: 1.6;
+  margin: 15px 0;
+}
+.evidence-card strong {
+  color: rgb(211, 125, 125);
+}/*# sourceMappingURL=style.css.map */
