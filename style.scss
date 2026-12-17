@@ -1,7 +1,77 @@
 $primary-color: rgb(211, 125, 125);
 $text-color: rgb(161, 158, 156);
 $background-color: rgb(88, 30, 30);
+ h2{
+    color: $primary-color;
+    text-align:center;
+ }
+.table {
+    width: 90%;
+    margin: 50px auto;
+    border-collapse: collapse;
+    background-color: $background-color;
 
+    thead {
+        background-color: $primary-color;
+
+        th {
+            color: white;
+            padding: 20px;
+            font-size: 20px;
+            text-align: left;
+            border: 1px solid $primary-color;
+        }
+    }
+
+    tbody {
+        tr {
+            background-color: rgba(255, 255, 255, 0.05);
+
+            &:nth-child(even) {
+                background-color: rgba(255, 255, 255, 0.1);
+            }
+
+            &:hover {
+                background-color: rgba(211, 125, 125, 0.2);
+            }
+        }
+
+        td {
+            color: $text-color;
+            padding: 18px 20px;
+            font-size: 18px;
+            border: 1px solid rgba(211, 125, 125, 0.4);
+        }
+    }
+
+    th:first-child,
+    td:first-child {
+        width: 15%;
+    }
+
+    th:nth-child(2),
+    td:nth-child(2) {
+        width: 55%;
+    }
+
+    th:last-child,
+    td:last-child {
+        width: 30%;
+    }
+}
+
+@media (max-width: 768px) {
+    .table {
+        width: 95%;
+
+        th, td {
+            padding: 12px 7px;
+            font-size: 13px;
+        }
+    }
+}
+
+<<<<<<< HEAD
 @mixin primary-mix{
     display: flex;
     flex-direction: column;
@@ -57,3 +127,5 @@ $background-color: rgb(88, 30, 30);
     }
 }
 
+=======
+>>>>>>> table
